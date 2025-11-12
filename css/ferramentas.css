@@ -1,0 +1,64 @@
+/* Estilo geral */
+h2 {
+  text-align: center;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #1c1c1c;
+}
+
+/* Cartões */
+.card {
+  margin: 15px;
+  border-radius: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Títulos dos blocos */
+.card h3 {
+  font-size: 18px;
+  margin-bottom: 15px;
+  color: #1a2e1a;
+}
+
+/* Inputs */
+input[type="number"] {
+  background: #f1f1f1;
+  border-radius: 10px;
+  padding: 12px;
+  font-size: 16px;
+  width: 100%;
+}
+
+/* Botões */
+.button {
+  border-radius: 12px;
+  font-weight: 500;
+  background-color: #e6f0e6;
+  color: #1c401c;
+  transition: background 0.3s;
+}
+
+.button:hover {
+  background-color: #cde5cd;
+}
+
+/* Resultado do IMC */
+#resultadoIMC p {
+  margin-top: 10px;
+  font-size: 16px;
+  color: #2e4b2e;
+}
+
+/* Alarme */
+.alarmes .item-content {
+  background: #f6f6f6;
+  border-radius: 10px;
+  margin-bottom: 8px;
+  padding: 10px;
+}
+
+/* Subtítulo do alarme */
+.item-subtitle {
+  color: #4e9a4e;
+  font-size: 14px;
+}

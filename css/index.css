@@ -1,0 +1,165 @@
+/* ======== Página Receitas ======== */
+.block{
+margin-bottom: 100px;
+}
+
+h2 {
+  text-align: center;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin: 20px 0;
+}
+
+/* Campo de busca */
+.search-bar {
+  display: flex;
+  align-items: center;
+  background: #f1f1f1;
+  border-radius: 12px;
+  padding: 8px 12px;
+  margin: 0 16px 15px;
+}
+
+.search-bar i {
+  color: #555;
+  margin-right: 8px;
+}
+
+.search-bar input {
+  border: none;
+  background: transparent;
+  width: 100%;
+  font-size: 16px;
+  outline: none;
+}
+
+/* Filtros */
+.filter-buttons {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  padding: 0 16px;
+  margin-bottom: 15px;
+}
+
+.filter-btn {
+  background: #f2f5f2;
+  border: none;
+  border-radius: 12px;
+  padding: 8px 16px;
+  font-size: 14px;
+  color: #1c3e1c;
+}
+
+.filter-btn.active {
+  background: #e1f0e1;
+  font-weight: 600;
+}
+
+/* Lista de receitas */
+.receitas-list ul {
+  margin: 0;
+  padding: 0 12px;
+}
+
+.receita-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  margin-bottom: 15px;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+}
+
+.receita-card img {
+  width: 148px;
+  height: 148px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+/* Texto dentro do card */
+.item-inner {
+  margin-left: 12px;
+}
+
+.tempo {
+  color: #4c9a4c;
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.titulo {
+  font-weight: 600;
+  color: #000;
+  margin-bottom: 5px;
+}
+
+.descricao {
+  color: #555;
+  font-size: 14px;
+  line-height: 1.4em;
+}
+
+.toolbar{
+    height: 80px;
+    background: #ffff;
+    border-top: 1px solid #f1f1f1;
+    font-size: 16px;
+}
+
+.tab-link{
+    display: flex;
+    justify-content: center;
+    flex-flow: column wrap;
+}
+
+.toolbar-inner .link{    
+    flex:1;
+    height: 80px;  
+    line-height: 25px; 
+	/*font-weight:bold;*/
+    color: #19c463;
+}
+.toolbar-inner{
+    background: #ffff;
+    border-top: 1px solid #f1f1f1;
+}
+
+.toolbar-inner .link:not(.active){
+    color:#000000;
+	font-weight:normal;
+}
+
+.toolbar-inner > .link i{
+    font-size: 36px;
+}
+
+.navbar .navbar-inner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.navbar .title {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    margin: 0;
+}
+
+.navbar .left {
+    position: absolute;
+    left: 15px;
+    z-index: 10;
+}
+
+.navbar .left img {
+    height: 36px; /* Altura fixa */
+    width: auto;  /* Largura automática para manter proporção */
+    max-height: 40px; /* Altura máxima */
+    object-fit: contain; /* Mantém a proporção da imagem */
+    margin: 50px;
+}
